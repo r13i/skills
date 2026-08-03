@@ -8,7 +8,6 @@ My collection of [Claude Code](https://claude.com/claude-code) agent skills. Dro
 |---|---|
 | [`tldr`](tldr/SKILL.md) | Shapes every response for an ADHD reader: lead with the next action, number the steps, verify repo/git state before instructing, concrete time estimates, no preamble/recap. Written to ASD-STE100 Simplified Technical English. |
 | [`commit-session`](commit-session/SKILL.md) | End-of-session shipping: stages the session's changes and generates a conventional commit message. |
-| [`neon-postgres`](neon-postgres/SKILL.md) | Guides and best practices for Neon Serverless Postgres: local dev, connection methods, auth, data API, CLI, platform SDKs. |
 
 ## Structure
 
@@ -18,7 +17,6 @@ Each skill is a directory with a `SKILL.md`: YAML frontmatter (`name`, `descript
 skills/
   tldr/SKILL.md
   commit-session/SKILL.md
-  neon-postgres/SKILL.md
 ```
 
 ## License
