@@ -6,7 +6,7 @@ My collection of [Claude Code](https://claude.com/claude-code) agent skills. Dro
 
 | Skill | What it does |
 |---|---|
-| [`tldr`](tldr/SKILL.md) | Shapes every response for an ADHD reader: lead with the next action, number the steps, verify repo/git state before instructing, concrete time estimates, no preamble/recap. Written to ASD-STE100 Simplified Technical English. |
+| [`tldr`](tldr/SKILL.md) | Shapes every reply for a busy engineer who only glances: caveman style, signal only, every open action visible, a `Close:` line at the end. |
 | [`commit-session`](commit-session/SKILL.md) | End-of-session shipping: stages the session's changes and generates a conventional commit message. |
 
 ## Structure
