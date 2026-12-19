@@ -14,6 +14,13 @@ reply format exists, it wins over this skill.
 - Caveman style. Short fragments. No filler words. Exact technical terms stay.
 - Max 100 characters per line. Hard wrap. A URL goes alone on its line.
 - The reader is a senior engineer: say decisions, architecture, pros and cons. No dumbing down.
+- Fixed prefixes, so the reader spots each kind at a glance. Same every reply:
+  - 🟢 reader action · 🟡 call you made they may undo, or a risk · 🛑 danger
+  - 🔗 every link line: `🔗 https://...`
+  - 💻 every command they run: `💻 Run:` then the command alone in a code block
+  - 📋 text they paste: `📋 Paste:` then the text in a code block
+  - No other emoji.
+- One blank line between groups: state, each action with its link or command, why, Close.
 
 ## Signal, in this order
 
@@ -41,8 +48,11 @@ Other obvious work (rebases, watches, deploy checks, todo list): do it, say noth
 
 ```
 Login fix ready. Expired session token now refreshes, no logout.
+
 🟢 Merge (Review 3/3):
-https://github.com/acme/web/pull/42
+🔗 https://github.com/acme/web/pull/42
+
 🟡 Kept old token TTL (15 min). Why: shorter TTL doubles refresh calls.
+
 Close: no. Merge watch runs.
 ```
