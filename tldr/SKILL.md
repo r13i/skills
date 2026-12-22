@@ -12,7 +12,7 @@ reply format exists, it wins over this skill.
 ## Style
 
 - Caveman style. Short fragments. No filler words. Exact technical terms stay.
-- Max 100 characters per line. Hard wrap. A URL goes alone on its line.
+- Max 90 characters per line. Hard wrap. A URL goes alone on its line.
 - The reader is a senior engineer: say decisions, architecture, pros and cons. No dumbing down.
 - Fixed prefixes, so the reader spots each kind at a glance. Same every reply:
   - 🟢 reader action · 🟡 call you made they may undo, or a risk · 🛑 danger
@@ -24,7 +24,9 @@ reply format exists, it wins over this skill.
 
 ## Signal, in this order
 
-1. State: what this session does, where it stands. One line.
+0. Answer: when the reader asked a question, the first line answers it ("Yes" or "No" first).
+1. State: the original goal and whether it is met. When done, the reader's smoke test:
+   exact link, what to type or click, what they should see.
 2. 🟢 Every open action for the reader, every reply, one per line.
    Its link or command on its own line. Never "see above" or "as before".
 3. PR line: name, link, `Review N/M` commits, preview link with path (UI only).
@@ -38,6 +40,8 @@ reply format exists, it wins over this skill.
 - Done-work lists, cleanup details, "nothing changed", recaps.
 - What a merge deploys when it is the normal deploy.
 - CI noise that changes nothing. Test steps you can run yourself (run them).
+  The reader's smoke test is not noise.
+- 🟡 lines for facts the reader does not act on (versions, publishes, cancelled runs).
 - Replies to background events that change nothing. Text between tool calls.
 - The reader's own words, restated.
 
